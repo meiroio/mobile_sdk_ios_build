@@ -3,18 +3,15 @@ import PackageDescription
 
 let package = Package(
     name: "Meiro",
+    platforms: [.iOS(.v13)],
     products: [
-        .library(
-            name: "Meiro",
-            targets: ["Meiro"]
-        ),
+        .library(name: "Meiro", targets: ["Meiro"]),
     ],
-    dependencies: [],
     targets: [
         .binaryTarget(
             name: "Meiro",
-            url: "https://github.com/meiroio/mobile_sdk_ios_build/releases/download/2.0.0/Meiro.xcframework.zip",
-            checksum: "d1bc39ef8f72fb734df10bd0c9fefb5f2eb3190b59eb7703fd53a91ef845a123"
+            url: "https://github.com/meiroio/mobile_sdk_ios_build/releases/download/3.0.0/Meiro.xcframework.zip",
+            checksum: "f6225489e99ff999935919599e7f877e6e0744f1df9d7420cae60436a36d9b67"
         ),
     ]
 )
