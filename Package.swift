@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Meiro",
-            url: "https://github.com/meiroio/mobile_sdk_ios_build/releases/download/3.0.0/Meiro.xcframework.zip",
-            checksum: "f6225489e99ff999935919599e7f877e6e0744f1df9d7420cae60436a36d9b67"
+            url: "https://github.com/meiroio/mobile_sdk_ios_build/releases/download/3.0.1/Meiro.xcframework.zip",
+            checksum: "1bbd0e147e3130587eb4759d63f0f9033fc3d1656045fb9e74348e2541420b96"
         ),
     ]
 )
